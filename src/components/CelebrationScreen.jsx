@@ -142,8 +142,8 @@ export default function CelebrationScreen({
         </div>
 
         {(deliveryAddress || mobile) && (
-          <section className="celebration-address-card" aria-label="Delivery Address">
-            <span className="address-tag">Santa&apos;s Delivery Address</span>
+          <section className="celebration-address-card" aria-label="Delivery Address for Santa">
+            <span className="address-tag">Delivery Address (For Santa)</span>
             <p className="address-name">{employeeName}</p>
             {deliveryAddress && <p className="address-line">{deliveryAddress}</p>}
             {mobile && (
