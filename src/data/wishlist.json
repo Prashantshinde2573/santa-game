@@ -1,0 +1,23 @@
+{
+  "employeeName": "Prashant Shinde",
+  "gifts": [
+    {
+      "name": "VEGA Dry-Up 2000W Hair Dryer",
+      "description": "2000W foldable hair dryer with 3 heat settings & cool shot button for quick daily styling.",
+      "image": "/assets/gift-1.webp",
+      "link": "https://www.flipkart.com/vega-vhdh-36-hair-dryer/p/itm4435f6570b0b3?pid=HDRH9N6YW9YVGUQB&lid=LSTHDRH9N6YW9YVGUQBSEHDDW&marketplace=FLIPKART&q=hair+dryer+for+men&store=zlw%2F79s%2Fmh8&srno=s_1_38&otracker=AS_QueryStore_OrganicAutoSuggest_1_9_sc_na_na&otracker1=AS_QueryStore_OrganicAutoSuggest_1_9_sc_na_na&fm=organic&iid=a26ddb41-b62b-4c56-be25-54ca2dcd0f36.HDRH9N6YW9YVGUQB.SEARCH&ppt=None&ppn=None&ssid=7cob5ugv6o0000001797321619400&qH=bab77389f7310dfd&ov_redirect=true&ov_redirect=true"
+    },
+    {
+      "name": "Sony Headphones",
+      "description": "Better music and focus.",
+      "image": "/assets/gift-2.svg",
+      "link": ""
+    },
+    {
+      "name": "Travel Gift Voucher",
+      "description": "A new travel experience.",
+      "image": "/assets/gift-3.svg",
+      "link": ""
+    }
+  ]
+}

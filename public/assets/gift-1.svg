@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none">
+  <defs>
+    <radialGradient id="bgGlow1" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#254E3D" />
+      <stop offset="100%" stop-color="#14251F" />
+    </radialGradient>
+    <linearGradient id="laptopLid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E5E9F0" />
+      <stop offset="100%" stop-color="#AAB4C2" />
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B4332" />
+      <stop offset="55%" stop-color="#14532D" />
+      <stop offset="100%" stop-color="#0F291E" />
+    </linearGradient>
+    <linearGradient id="goldRibbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D99B1E" />
+      <stop offset="50%" stop-color="#F5C542" />
+      <stop offset="100%" stop-color="#D99B1E" />
+    </linearGradient>
+  </defs>
+
+  <rect width="320" height="240" rx="24" fill="url(#bgGlow1)" />
+  <circle cx="52" cy="44" r="2.5" fill="#F5C542" opacity="0.8" />
+  <circle cx="270" cy="52" r="3" fill="#FFFFFF" opacity="0.55" />
+  <circle cx="250" cy="186" r="2" fill="#F5C542" opacity="0.7" />
+  <circle cx="64" cy="180" r="2" fill="#FFFFFF" opacity="0.4" />
+
+  <!-- Ground shadow -->
+  <ellipse cx="160" cy="192" rx="98" ry="14" fill="#0A1410" opacity="0.65" />
+
+  <!-- Laptop screen frame -->
+  <rect x="74" y="54" width="172" height="112" rx="10" fill="#1F2937" stroke="url(#laptopLid)" stroke-width="4" />
+  <rect x="82" y="62" width="156" height="96" rx="5" fill="url(#screenGrad)" />
+
+  <!-- Festive wallpaper on screen -->
+  <circle cx="160" cy="110" r="32" fill="#F5C542" opacity="0.16" />
+  <path d="M160 80 L176 108 H167 L180 129 H140 L153 108 H144 Z" fill="#2D8A56" />
+  <rect x="156" y="129" width="8" height="10" rx="1" fill="#8B5A2B" />
+  <circle cx="160" cy="77" r="4" fill="#F5C542" />
+  <circle cx="155" cy="105" r="2.5" fill="#C62828" />
+  <circle cx="166" cy="118" r="2.5" fill="#F5C542" />
+  <circle cx="152" cy="122" r="2.5" fill="#FFFFFF" />
+
+  <!-- Camera dot -->
+  <circle cx="160" cy="58" r="1.8" fill="#64748B" />
+
+  <!-- Laptop base -->
+  <path d="M52 168 H268 L278 182 C279 185 276 188 272 188 H48 C44 188 41 185 42 182 Z" fill="url(#laptopLid)" />
+  <rect x="136" y="168" width="48" height="5" rx="2.5" fill="#7D8898" />
+  <rect x="92" y="173" width="136" height="4" rx="2" fill="#475569" opacity="0.45" />
+
+  <!-- Festive Red & Gold Bow on top corner -->
+  <path d="M222 44 C210 34 202 48 214 56 L228 56 Z" fill="#C62828" />
+  <path d="M236 44 C248 34 256 48 244 56 L230 56 Z" fill="#C62828" />
+  <circle cx="229" cy="54" r="6" fill="url(#goldRibbon)" />
+</svg>

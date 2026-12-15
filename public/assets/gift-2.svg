@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none">
+  <defs>
+    <radialGradient id="bgGlow2" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#381C1E" />
+      <stop offset="100%" stop-color="#14251F" />
+    </radialGradient>
+    <linearGradient id="metalBand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F7FA" />
+      <stop offset="50%" stop-color="#94A3B8" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+    <linearGradient id="cupGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D3748" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+  </defs>
+
+  <rect width="320" height="240" rx="24" fill="url(#bgGlow2)" />
+  <circle cx="48" cy="60" r="2.5" fill="#F5C542" opacity="0.75" />
+  <circle cx="268" cy="48" r="2.5" fill="#FFFFFF" opacity="0.55" />
+  <circle cx="272" cy="184" r="3" fill="#F5C542" opacity="0.65" />
+
+  <!-- Sound waves -->
+  <path d="M56 118 C46 130 46 150 56 162" stroke="#F5C542" stroke-width="3" stroke-linecap="round" opacity="0.45" />
+  <path d="M44 106 C30 124 30 156 44 174" stroke="#F5C542" stroke-width="2.5" stroke-linecap="round" opacity="0.25" />
+  <path d="M264 118 C274 130 274 150 264 162" stroke="#F5C542" stroke-width="3" stroke-linecap="round" opacity="0.45" />
+  <path d="M276 106 C290 124 290 156 276 174" stroke="#F5C542" stroke-width="2.5" stroke-linecap="round" opacity="0.25" />
+
+  <!-- Shadow -->
+  <ellipse cx="160" cy="196" rx="76" ry="13" fill="#09130F" opacity="0.7" />
+
+  <!-- Headband arch -->
+  <path d="M90 132 C90 74 122 50 160 50 C198 50 230 74 230 132" stroke="url(#metalBand)" stroke-width="14" stroke-linecap="round" />
+  <path d="M108 82 C126 60 144 54 160 54 C176 54 194 60 212 82" stroke="#C62828" stroke-width="16" stroke-linecap="round" />
+
+  <!-- Gold accents -->
+  <rect x="83" y="114" width="14" height="18" rx="4" fill="#F5C542" />
+  <rect x="223" y="114" width="14" height="18" rx="4" fill="#F5C542" />
+
+  <!-- Left Earcup -->
+  <rect x="74" y="124" width="32" height="58" rx="14" fill="url(#cupGrad)" stroke="#475569" stroke-width="2" />
+  <rect x="98" y="128" width="14" height="50" rx="7" fill="#1F2937" />
+  <circle cx="88" cy="153" r="6" fill="#F5C542" opacity="0.85" />
+
+  <!-- Right Earcup -->
+  <rect x="214" y="124" width="32" height="58" rx="14" fill="url(#cupGrad)" stroke="#475569" stroke-width="2" />
+  <rect x="208" y="128" width="14" height="50" rx="7" fill="#1F2937" />
+  <circle cx="232" cy="153" r="6" fill="#F5C542" opacity="0.85" />
+
+  <!-- Holly ornament -->
+  <circle cx="160" cy="54" r="5" fill="#F5C542" />
+</svg>

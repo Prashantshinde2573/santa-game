@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none">
+  <defs>
+    <radialGradient id="bgGlow3" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#1E4A36" />
+      <stop offset="100%" stop-color="#14251F" />
+    </radialGradient>
+    <linearGradient id="ticketGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5C542" />
+      <stop offset="55%" stop-color="#E7AA22" />
+      <stop offset="100%" stop-color="#C98A12" />
+    </linearGradient>
+    <linearGradient id="ticketBack" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C62828" />
+      <stop offset="100%" stop-color="#8E1919" />
+    </linearGradient>
+  </defs>
+
+  <rect width="320" height="240" rx="24" fill="url(#bgGlow3)" />
+  <circle cx="58" cy="52" r="2.5" fill="#FFFFFF" opacity="0.6" />
+  <circle cx="268" cy="60" r="2.5" fill="#F5C542" opacity="0.8" />
+  <circle cx="256" cy="186" r="2" fill="#FFFFFF" opacity="0.5" />
+
+  <!-- Shadow -->
+  <ellipse cx="160" cy="192" rx="95" ry="13" fill="#09130F" opacity="0.65" />
+
+  <!-- Back boarding pass -->
+  <g transform="rotate(-8 160 120)">
+    <rect x="64" y="70" width="192" height="92" rx="12" fill="url(#ticketBack)" stroke="#F5C542" stroke-width="2" />
+    <line x1="204" y1="74" x2="204" y2="158" stroke="#F5C542" stroke-width="2" stroke-dasharray="5 5" opacity="0.6" />
+  </g>
+
+  <!-- Front golden travel voucher -->
+  <g transform="rotate(4 160 124)">
+    <rect x="62" y="78" width="196" height="96" rx="14" fill="url(#ticketGrad)" />
+    <rect x="70" y="86" width="180" height="80" rx="9" fill="#FFFDF5" opacity="0.92" />
+    <line x1="202" y1="86" x2="202" y2="166" stroke="#C62828" stroke-width="2" stroke-dasharray="5 5" opacity="0.45" />
+
+    <!-- Airplane icon -->
+    <path d="M98 124 L132 118 L148 100 L155 100 L146 118 L166 116 L174 109 L179 109 L174 119 L179 129 L174 129 L166 122 L146 120 L155 138 L148 138 L132 120 Z" fill="#14532D" />
+
+    <!-- Voucher lines -->
+    <rect x="92" y="145" width="76" height="6" rx="3" fill="#C62828" opacity="0.85" />
+    <rect x="92" y="155" width="50" height="4" rx="2" fill="#14532D" opacity="0.45" />
+
+    <!-- Stamp -->
+    <circle cx="226" cy="126" r="16" stroke="#C62828" stroke-width="2.5" stroke-dasharray="4 3" />
+    <path d="M220 126 L225 131 L234 121" stroke="#14532D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>
