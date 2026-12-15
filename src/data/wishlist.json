@@ -1,5 +1,7 @@
 {
   "employeeName": "Prashant Shinde",
+  "deliveryAddress": "Sairaj building, on jarli mugali road, Mugali. Tal- Gadhinglaj, Dist- Kolhapur. Pin-416551.",
+  "mobile": "9130561382",
   "gifts": [
     {
       "name": "VEGA Dry-Up 2000W Hair Dryer",
@@ -14,10 +16,10 @@
       "link": "https://www.capesindia.com/products/macbook-air-13-m4-2025-skins-wraps-covers?variant=45762566127846"
     },
     {
-      "name": "Travel Gift Voucher",
-      "description": "A new travel experience.",
+      "name": "100W Type-C Fast Charging Cable",
+      "description": "100W USB-A to Type-C fast charging cable for OnePlus & compatible devices.",
       "image": "/assets/gift-3.svg",
-      "link": ""
+      "link": "https://www.amazon.in/Charging-OnePlus-Type-C-Compatible-Devices/dp/B0HPPLP7BM/ref=sr_1_4?crid=3OSMO9DBI21LI&dib=eyJ2IjoiMSJ9.qadcyWmrrx_ubR7mTVU-of1J25nq2PTWzR-rM8MDWsNW3lrX_UVQEmqZvq3OZeA8c3W1yVFKj4T_GXzfNt0uMN8lmF24Lskwd4PjVhRq4SNNZSTYzNLoT-IeGGbwxMZlnuQqPRkdec48tBhAnh_-6J5SmVyA5dKCWqUmjtUpXBwhuvTSEMpVrQDmH7BhjYmNfmCdzIeofN6dhOZ_sbyTsISERwmVwMSeLlrMtCS0UuM.BZKsIWqfEsrkAnPmqbb7u4ZpjycprsMwoLlbkVZynM4&dib_tag=se&keywords=100%2Bwatt%2Bcharging%2Bcable%2Btype%2Bc%2Bto%2Busb&nsdOptOutParam=true&qid=1797338044&sprefix=100%2Bwatt%2Bcharging%2Bcable%2Btype%2Bc%2Bto%2Bus%2Caps%2C336&sr=8-4&th=1"
     }
   ]
 }

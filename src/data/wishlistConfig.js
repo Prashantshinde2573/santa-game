@@ -10,6 +10,8 @@ export function getWishlistConfig() {
   const params = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
 
   const employeeName = params?.get('name')?.trim() || wishlistJson.employeeName || 'Employee Name';
+  const deliveryAddress = wishlistJson.deliveryAddress || '';
+  const mobile = wishlistJson.mobile || '';
 
   const gifts = baseGifts.map((gift, index) => {
     const customName = params?.get(`g${index + 1}`)?.trim();
@@ -36,5 +38,5 @@ export function getWishlistConfig() {
     });
   }
 
-  return { employeeName, gifts };
+  return { employeeName, deliveryAddress, mobile, gifts };
 }

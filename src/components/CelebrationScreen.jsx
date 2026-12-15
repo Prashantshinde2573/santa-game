@@ -63,6 +63,8 @@ function ConfettiOverlay() {
 
 export default function CelebrationScreen({
   employeeName,
+  deliveryAddress,
+  mobile,
   gifts,
   muted,
   onToggleMute,
@@ -138,6 +140,19 @@ export default function CelebrationScreen({
             </article>
           ))}
         </div>
+
+        {(deliveryAddress || mobile) && (
+          <section className="celebration-address-card" aria-label="Delivery Address">
+            <span className="address-tag">Santa&apos;s Delivery Address</span>
+            <p className="address-name">{employeeName}</p>
+            {deliveryAddress && <p className="address-line">{deliveryAddress}</p>}
+            {mobile && (
+              <p className="address-mobile">
+                Mob: <strong>{mobile}</strong>
+              </p>
+            )}
+          </section>
+        )}
 
         <div className="celebration-footer">
           <p className="happy-christmas-text">Happy Christmas!</p>

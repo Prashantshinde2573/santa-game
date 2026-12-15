@@ -7,7 +7,7 @@ import { getWishlistConfig } from './data/wishlistConfig';
 import { soundEngine } from './audio/soundEngine';
 
 export default function App() {
-  const { employeeName, gifts } = useMemo(() => getWishlistConfig(), []);
+  const { employeeName, deliveryAddress, mobile, gifts } = useMemo(() => getWishlistConfig(), []);
 
   const [phase, setPhase] = useState('welcome'); // 'welcome' | 'playing' | 'celebration'
   const [runId, setRunId] = useState(1);
@@ -155,6 +155,8 @@ export default function App() {
       {phase === 'celebration' && (
         <CelebrationScreen
           employeeName={employeeName}
+          deliveryAddress={deliveryAddress}
+          mobile={mobile}
           gifts={gifts}
           muted={muted}
           onToggleMute={handleToggleMute}

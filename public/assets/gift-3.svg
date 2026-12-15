@@ -1,49 +1,65 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none">
   <defs>
-    <radialGradient id="bgGlow3" cx="50%" cy="45%" r="55%">
-      <stop offset="0%" stop-color="#1E4A36" />
-      <stop offset="100%" stop-color="#14251F" />
+    <radialGradient id="bgCable" cx="50%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#FFF5F5" />
+      <stop offset="100%" stop-color="#F1F5F9" />
     </radialGradient>
-    <linearGradient id="ticketGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F5C542" />
-      <stop offset="55%" stop-color="#E7AA22" />
-      <stop offset="100%" stop-color="#C98A12" />
+    <linearGradient id="cableRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E11D48" />
+      <stop offset="50%" stop-color="#C62828" />
+      <stop offset="100%" stop-color="#991B1B" />
     </linearGradient>
-    <linearGradient id="ticketBack" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#C62828" />
-      <stop offset="100%" stop-color="#8E1919" />
+    <linearGradient id="metalTip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="50%" stop-color="#CBD5E1" />
+      <stop offset="100%" stop-color="#64748B" />
     </linearGradient>
   </defs>
 
-  <rect width="320" height="240" rx="24" fill="url(#bgGlow3)" />
-  <circle cx="58" cy="52" r="2.5" fill="#FFFFFF" opacity="0.6" />
-  <circle cx="268" cy="60" r="2.5" fill="#F5C542" opacity="0.8" />
-  <circle cx="256" cy="186" r="2" fill="#FFFFFF" opacity="0.5" />
+  <rect width="320" height="240" rx="20" fill="url(#bgCable)" />
 
-  <!-- Shadow -->
-  <ellipse cx="160" cy="192" rx="95" ry="13" fill="#09130F" opacity="0.65" />
+  <!-- Subtle shadow -->
+  <ellipse cx="160" cy="196" rx="96" ry="12" fill="#0F172A" opacity="0.12" />
 
-  <!-- Back boarding pass -->
-  <g transform="rotate(-8 160 120)">
-    <rect x="64" y="70" width="192" height="92" rx="12" fill="url(#ticketBack)" stroke="#F5C542" stroke-width="2" />
-    <line x1="204" y1="74" x2="204" y2="158" stroke="#F5C542" stroke-width="2" stroke-dasharray="5 5" opacity="0.6" />
+  <!-- Coiled 100W Red Fast-Charge Cable -->
+  <path
+    d="M84 114 C64 114 58 148 84 154 C112 160 120 82 158 84 C196 86 196 164 162 164 C128 164 128 96 168 96 C206 96 208 156 238 142"
+    stroke="url(#cableRed)"
+    stroke-width="11"
+    stroke-linecap="round"
+    fill="none"
+  />
+  <path
+    d="M84 114 C64 114 58 148 84 154 C112 160 120 82 158 84 C196 86 196 164 162 164 C128 164 128 96 168 96 C206 96 208 156 238 142"
+    stroke="#FCA5A5"
+    stroke-width="2.5"
+    stroke-linecap="round"
+    stroke-dasharray="10 14"
+    opacity="0.55"
+    fill="none"
+  />
+
+  <!-- Left USB-A Connector -->
+  <g transform="translate(58, 92) rotate(-12)">
+    <rect x="0" y="6" width="26" height="24" rx="3" fill="url(#metalTip)" stroke="#475569" stroke-width="1.5" />
+    <rect x="6" y="12" width="5" height="4" rx="1" fill="#334155" />
+    <rect x="6" y="20" width="5" height="4" rx="1" fill="#334155" />
+    <rect x="24" y="3" width="32" height="30" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" />
+    <rect x="30" y="9" width="20" height="18" rx="3" fill="#C62828" />
   </g>
 
-  <!-- Front golden travel voucher -->
-  <g transform="rotate(4 160 124)">
-    <rect x="62" y="78" width="196" height="96" rx="14" fill="url(#ticketGrad)" />
-    <rect x="70" y="86" width="180" height="80" rx="9" fill="#FFFDF5" opacity="0.92" />
-    <line x1="202" y1="86" x2="202" y2="166" stroke="#C62828" stroke-width="2" stroke-dasharray="5 5" opacity="0.45" />
+  <!-- Right USB Type-C Connector -->
+  <g transform="translate(222, 118) rotate(14)">
+    <rect x="0" y="4" width="30" height="26" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" />
+    <rect x="6" y="9" width="18" height="16" rx="3" fill="#C62828" />
+    <rect x="28" y="9" width="22" height="16" rx="5" fill="url(#metalTip)" stroke="#475569" stroke-width="1.5" />
+    <rect x="34" y="14" width="10" height="6" rx="3" fill="#334155" />
+  </g>
 
-    <!-- Airplane icon -->
-    <path d="M98 124 L132 118 L148 100 L155 100 L146 118 L166 116 L174 109 L179 109 L174 119 L179 129 L174 129 L166 122 L146 120 L155 138 L148 138 L132 120 Z" fill="#14532D" />
-
-    <!-- Voucher lines -->
-    <rect x="92" y="145" width="76" height="6" rx="3" fill="#C62828" opacity="0.85" />
-    <rect x="92" y="155" width="50" height="4" rx="2" fill="#14532D" opacity="0.45" />
-
-    <!-- Stamp -->
-    <circle cx="226" cy="126" r="16" stroke="#C62828" stroke-width="2.5" stroke-dasharray="4 3" />
-    <path d="M220 126 L225 131 L234 121" stroke="#14532D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- 100W Fast Charge Badge -->
+  <g transform="translate(114, 24)">
+    <rect width="92" height="30" rx="15" fill="#14251F" stroke="#F5C542" stroke-width="2" />
+    <path d="M22 8 L15 17 H21 L19 23 L27 14 H21 Z" fill="#F5C542" />
+    <text x="58" y="20" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="bold">100W</text>
   </g>
 </svg>
