@@ -1,4 +1,4 @@
-export default function WelcomeOverlay({ employeeName, muted, onToggleMute, onStart }) {
+export default function WelcomeOverlay({ employeeName, giftCount = 4, muted, onToggleMute, onStart }) {
   return (
     <div className="welcome-overlay">
       <div className="top-utility-row">
@@ -28,7 +28,7 @@ export default function WelcomeOverlay({ employeeName, muted, onToggleMute, onSt
 
         <h1 className="welcome-title">Super Santa&apos;s Christmas Run</h1>
         <p className="welcome-subtitle">
-          Run, jump &amp; bonk the 3 glowing &ldquo;? Gift Blocks&rdquo; to unlock your Christmas wishlist!
+          Run, jump &amp; bonk the {giftCount} glowing &ldquo;? Gift Blocks&rdquo; to unlock your Christmas wishlist!
         </p>
 
         <button type="button" className="cta-primary" onClick={onStart}>

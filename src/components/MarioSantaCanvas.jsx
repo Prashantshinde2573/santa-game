@@ -20,6 +20,7 @@ function rectsOverlap(ax, ay, aw, ah, bx, by, bw, bh) {
 export default function MarioSantaCanvas({
   phase,
   runId,
+  giftCount = 4,
   touchControlsRef,
   onGiftCollected,
   onStatsChange,
@@ -74,7 +75,7 @@ export default function MarioSantaCanvas({
       blocks: createInitialBlocks(),
       coins: createInitialCoins(),
       enemies: createInitialEnemies(),
-      giftsCollected: [false, false, false],
+      giftsCollected: Array.from({ length: giftCount }, () => false),
       coinCount: 0,
       score: 0,
       camX: 0,
@@ -289,7 +290,7 @@ export default function MarioSantaCanvas({
         if (p.y + p.h < GROUND_Y) {
           p.y = Math.min(GROUND_Y - p.h, p.y + 195 * dt);
         } else {
-          p.x = Math.min(3250, p.x + 150 * dt);
+          p.x = Math.min(FLAGPOLE.x + 110, p.x + 150 * dt);
           p.runCycle += dt * 10;
         }
 
@@ -863,17 +864,18 @@ export default function MarioSantaCanvas({
       ctx.fillText('GOAL', poleX + 10, fy + 20);
 
       // Cozy Cabin at end of level
+      const cabinX = FLAGPOLE.x + 85;
       ctx.fillStyle = '#7C2D12';
-      ctx.fillRect(3225, GROUND_Y - 90, 105, 90);
+      ctx.fillRect(cabinX, GROUND_Y - 90, 105, 90);
       ctx.fillStyle = '#14532D';
-      ctx.fillRect(3264, GROUND_Y - 52, 28, 52);
+      ctx.fillRect(cabinX + 39, GROUND_Y - 52, 28, 52);
       ctx.fillStyle = '#F5C542';
-      ctx.fillRect(3238, GROUND_Y - 68, 18, 18);
+      ctx.fillRect(cabinX + 13, GROUND_Y - 68, 18, 18);
       ctx.fillStyle = '#C62828';
       ctx.beginPath();
-      ctx.moveTo(3215, GROUND_Y - 90);
-      ctx.lineTo(3277, GROUND_Y - 142);
-      ctx.lineTo(3340, GROUND_Y - 90);
+      ctx.moveTo(cabinX - 10, GROUND_Y - 90);
+      ctx.lineTo(cabinX + 52, GROUND_Y - 142);
+      ctx.lineTo(cabinX + 115, GROUND_Y - 90);
       ctx.closePath();
       ctx.fill();
 
@@ -939,7 +941,7 @@ export default function MarioSantaCanvas({
       window.removeEventListener('keydown', handleKeyDown);
       window.removeEventListener('keyup', handleKeyUp);
     };
-  }, [runId, touchControlsRef]);
+  }, [runId, giftCount, touchControlsRef]);
 
   return <canvas ref={canvasRef} className="mario-canvas" />;
 }

@@ -37,7 +37,7 @@ export default function GameHud({
           </div>
           <div className="hud-chip score-chip" aria-live="polite">
             <span className="chip-label">Gifts:</span>
-            <strong className="chip-value gold-text">{giftCount}/3</strong>
+            <strong className="chip-value gold-text">{giftCount}/{gifts.length}</strong>
           </div>
         </div>
 
@@ -112,7 +112,7 @@ export default function GameHud({
                   </a>
                 )}
                 <button type="button" className="gift-continue-btn" onClick={onDismissReveal}>
-                  {giftCount === 3 ? 'Run to the Star Flagpole!' : 'Keep Running!'}
+                  {giftCount === gifts.length ? 'Run to the Star Flagpole!' : 'Keep Running!'}
                 </button>
               </div>
             </div>

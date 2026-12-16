@@ -11,7 +11,7 @@ export default function App() {
 
   const [phase, setPhase] = useState('welcome'); // 'welcome' | 'playing' | 'celebration'
   const [runId, setRunId] = useState(1);
-  const [collectedGifts, setCollectedGifts] = useState([false, false, false]);
+  const [collectedGifts, setCollectedGifts] = useState(() => gifts.map(() => false));
   const [stats, setStats] = useState({ coins: 0, score: 0 });
   const [activeRevealIndex, setActiveRevealIndex] = useState(null);
   const [hintMessage, setHintMessage] = useState('');
@@ -45,11 +45,11 @@ export default function App() {
     clearAllTimers();
     touchControlsRef.current = { left: false, right: false, jump: false };
     setRunId((n) => n + 1);
-    setCollectedGifts([false, false, false]);
+    setCollectedGifts(gifts.map(() => false));
     setStats({ coins: 0, score: 0 });
     setActiveRevealIndex(null);
     setHintMessage('');
-  }, [clearAllTimers]);
+  }, [clearAllTimers, gifts]);
 
   const handleToggleMute = useCallback(() => {
     setMuted((prev) => {
@@ -99,11 +99,11 @@ export default function App() {
   const handleMissingGiftsHint = useCallback(
     (remaining) => {
       setHintMessage(
-        `Grab all 3 "? Gift Blocks" before finishing! (${remaining} left behind you)`
+        `Grab all ${gifts.length} "? Gift Blocks" before finishing! (${remaining} left behind you)`
       );
       registerTimer(() => setHintMessage(''), 2600);
     },
-    [registerTimer]
+    [registerTimer, gifts.length]
   );
 
   const handleLevelComplete = useCallback(() => {
@@ -112,13 +112,14 @@ export default function App() {
     setActiveRevealIndex(null);
     setPhase('celebration');
     soundEngine.playCelebration();
-  }, [clearAllTimers]);
+  }, [clearAllTimers, gifts]);
 
   return (
     <main className="gallery-stage">
       <MarioSantaCanvas
         phase={phase}
         runId={runId}
+        giftCount={gifts.length}
         touchControlsRef={touchControlsRef}
         onGiftCollected={handleGiftCollected}
         onStatsChange={setStats}
@@ -129,6 +130,7 @@ export default function App() {
       {phase === 'welcome' && (
         <WelcomeOverlay
           employeeName={employeeName}
+          giftCount={gifts.length}
           muted={muted}
           onToggleMute={handleToggleMute}
           onStart={handleStartGame}

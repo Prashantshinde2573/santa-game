@@ -6,7 +6,7 @@ import wishlistJson from './wishlist.json';
  * personalize the booth per employee without rebuilding if desired.
  */
 export function getWishlistConfig() {
-  const baseGifts = Array.isArray(wishlistJson.gifts) ? wishlistJson.gifts.slice(0, 3) : [];
+  const baseGifts = Array.isArray(wishlistJson.gifts) ? wishlistJson.gifts : [];
   const params = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
 
   const employeeName = params?.get('name')?.trim() || wishlistJson.employeeName || 'Employee Name';

@@ -1,4 +1,4 @@
-export const WORLD_WIDTH = 3400;
+export const WORLD_WIDTH = 3950;
 export const VIRTUAL_HEIGHT = 540;
 export const GROUND_Y = 460;
 export const TILE = 42;
@@ -18,7 +18,7 @@ export const PHYSICS = {
 export const GROUND_SEGMENTS = [
   { x: 0, w: 1080 },
   { x: 1190, w: 960 },
-  { x: 2270, w: 1130 },
+  { x: 2270, w: 1680 },
 ];
 
 // Green snowy Mario pipes
@@ -61,13 +61,19 @@ export function createInitialBlocks() {
     { id: 'b12', x: 2594, y: 310, w: TILE, h: TILE, kind: 'coin_block', hit: false, bumpY: 0 },
     { id: 'b13', x: 2636, y: 310, w: TILE, h: TILE, kind: 'brick', hit: false, bumpY: 0 },
 
+    // Section 4: Gift Block #4 before final flagpole stretch
+    { id: 'b14', x: 3020, y: 316, w: TILE, h: TILE, kind: 'brick', hit: false, bumpY: 0 },
+    { id: 'g4', x: 3062, y: 316, w: TILE, h: TILE, kind: 'gift_block', giftIndex: 3, hit: false, bumpY: 0 },
+    { id: 'b15', x: 3104, y: 316, w: TILE, h: TILE, kind: 'coin_block', hit: false, bumpY: 0 },
+    { id: 'b16', x: 3146, y: 316, w: TILE, h: TILE, kind: 'brick', hit: false, bumpY: 0 },
+
     // Final Mario-style pyramid stairs before flagpole
-    { id: 'f1', x: 2920, y: 418, w: TILE, h: TILE, kind: 'step', hit: false, bumpY: 0 },
-    { id: 'f2', x: 2962, y: 376, w: TILE, h: TILE, kind: 'step', hit: false, bumpY: 0 },
-    { id: 'f3', x: 2962, y: 418, w: TILE, h: TILE, kind: 'step', hit: false, bumpY: 0 },
-    { id: 'f4', x: 3004, y: 334, w: TILE, h: TILE, kind: 'step', hit: false, bumpY: 0 },
-    { id: 'f5', x: 3004, y: 376, w: TILE, h: TILE, kind: 'step', hit: false, bumpY: 0 },
-    { id: 'f6', x: 3004, y: 418, w: TILE, h: TILE, kind: 'step', hit: false, bumpY: 0 },
+    { id: 'f1', x: 3420, y: 418, w: TILE, h: TILE, kind: 'step', hit: false, bumpY: 0 },
+    { id: 'f2', x: 3462, y: 376, w: TILE, h: TILE, kind: 'step', hit: false, bumpY: 0 },
+    { id: 'f3', x: 3462, y: 418, w: TILE, h: TILE, kind: 'step', hit: false, bumpY: 0 },
+    { id: 'f4', x: 3504, y: 334, w: TILE, h: TILE, kind: 'step', hit: false, bumpY: 0 },
+    { id: 'f5', x: 3504, y: 376, w: TILE, h: TILE, kind: 'step', hit: false, bumpY: 0 },
+    { id: 'f6', x: 3504, y: 418, w: TILE, h: TILE, kind: 'step', hit: false, bumpY: 0 },
   ];
 }
 
@@ -82,6 +88,8 @@ export function createInitialCoins() {
     [2185, 330], [2225, 315], [2265, 330],
     [2530, 262], [2614, 262],
     [2740, 415], [2780, 415],
+    [3040, 268], [3125, 268],
+    [3250, 415], [3290, 415],
   ];
   return coords.map(([x, y], idx) => ({
     id: `c-${idx}`,
@@ -97,11 +105,12 @@ export function createInitialEnemies() {
     { id: 'e1', x: 740, y: GROUND_Y - 34, w: 34, h: 34, vx: -68, minX: 520, maxX: 900, alive: true, squashTimer: 0 },
     { id: 'e2', x: 1700, y: GROUND_Y - 34, w: 34, h: 34, vx: 76, minX: 1520, maxX: 1990, alive: true, squashTimer: 0 },
     { id: 'e3', x: 2560, y: GROUND_Y - 34, w: 34, h: 34, vx: -82, minX: 2430, maxX: 2790, alive: true, squashTimer: 0 },
+    { id: 'e4', x: 3120, y: GROUND_Y - 34, w: 34, h: 34, vx: 74, minX: 2910, maxX: 3370, alive: true, squashTimer: 0 },
   ];
 }
 
 export const FLAGPOLE = {
-  x: 3140,
+  x: 3640,
   baseY: GROUND_Y,
   height: 230,
 };
